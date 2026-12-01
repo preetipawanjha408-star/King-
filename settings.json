@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "Abhayhost",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "playAbhay.aternos.me",
-    "port": 40479,
+    "port": 45278,
     "version": "1.21.1",
     "try-creative": false
   },
